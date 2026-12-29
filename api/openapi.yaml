@@ -128,7 +128,7 @@ info:
 
     Le entità contengono una proprietà `ConcurrencyToken`. Quando si aggiorna un'entità tramite `PUT`, il token nel body della richiesta viene confrontato con il valore memorizzato. Se differiscono, viene restituito un `422 Unprocessable Entity`. Usare sempre l'ultimo token ricevuto da una risposta `GET` o `POST`.
   title: Amica Cloud API
-  version: 3.3.8
+  version: 3.3.9
   x-logo:
     url: https://gestionaleamica.com/assets/img/Logo_Amica_Scritta.png
     altText: "Amica: tutto il software che serve per gestire la tua azienda"
@@ -71109,7 +71109,7 @@ components:
             calcoloPrezzi: Manuale
             validoAl: 2000-01-23T04:56:07.000+00:00
             righe:
-            - provvigioneCapoArea: 2.5
+            - provvigioneCapoArea: 0.025
               sconto2: 0.05
               sconto3: 0.0
               sconto4: 0.0
@@ -71247,11 +71247,11 @@ components:
                 produttoreId: 1
                 concurrencyToken: 12345
                 articoloComposto: false
-              provvigioneAgente: 5.0
+              provvigioneAgente: 0.05
               prestazioneId: 1
               id: 1
               concurrencyToken: 12345
-            - provvigioneCapoArea: 2.5
+            - provvigioneCapoArea: 0.025
               sconto2: 0.05
               sconto3: 0.0
               sconto4: 0.0
@@ -71389,7 +71389,7 @@ components:
                 produttoreId: 1
                 concurrencyToken: 12345
                 articoloComposto: false
-              provvigioneAgente: 5.0
+              provvigioneAgente: 0.05
               prestazioneId: 1
               id: 1
               concurrencyToken: 12345
@@ -71556,7 +71556,7 @@ components:
             calcoloPrezzi: Manuale
             validoAl: 2000-01-23T04:56:07.000+00:00
             righe:
-            - provvigioneCapoArea: 2.5
+            - provvigioneCapoArea: 0.025
               sconto2: 0.05
               sconto3: 0.0
               sconto4: 0.0
@@ -71694,11 +71694,11 @@ components:
                 produttoreId: 1
                 concurrencyToken: 12345
                 articoloComposto: false
-              provvigioneAgente: 5.0
+              provvigioneAgente: 0.05
               prestazioneId: 1
               id: 1
               concurrencyToken: 12345
-            - provvigioneCapoArea: 2.5
+            - provvigioneCapoArea: 0.025
               sconto2: 0.05
               sconto3: 0.0
               sconto4: 0.0
@@ -71836,7 +71836,7 @@ components:
                 produttoreId: 1
                 concurrencyToken: 12345
                 articoloComposto: false
-              provvigioneAgente: 5.0
+              provvigioneAgente: 0.05
               prestazioneId: 1
               id: 1
               concurrencyToken: 12345
@@ -73020,7 +73020,7 @@ components:
       additionalProperties: false
       description: Bene o servizio fatturato.
       example:
-        provvigioneCapoArea: 5.0
+        provvigioneCapoArea: 0.05
         scontoIncondizionato: 5.0
         magazzinoId: 1
         causaleIva:
@@ -73140,7 +73140,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -73278,11 +73278,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -73420,7 +73420,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -73587,7 +73587,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -73725,11 +73725,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -73867,7 +73867,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -74419,7 +74419,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -74557,11 +74557,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -74699,7 +74699,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -74866,7 +74866,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -75004,11 +75004,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -75146,7 +75146,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -75366,7 +75366,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -75504,11 +75504,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -75646,7 +75646,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -75813,7 +75813,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -75951,11 +75951,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -76093,7 +76093,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -76324,7 +76324,7 @@ components:
                   calcoloPrezzi: Manuale
                   validoAl: 2000-01-23T04:56:07.000+00:00
                   righe:
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -76462,11 +76462,11 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -76604,7 +76604,7 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
@@ -76771,7 +76771,7 @@ components:
                   calcoloPrezzi: Manuale
                   validoAl: 2000-01-23T04:56:07.000+00:00
                   righe:
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -76909,11 +76909,11 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -77051,7 +77051,7 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
@@ -77404,7 +77404,7 @@ components:
                   calcoloPrezzi: Manuale
                   validoAl: 2000-01-23T04:56:07.000+00:00
                   righe:
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -77542,11 +77542,11 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -77684,7 +77684,7 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
@@ -77851,7 +77851,7 @@ components:
                   calcoloPrezzi: Manuale
                   validoAl: 2000-01-23T04:56:07.000+00:00
                   righe:
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -77989,11 +77989,11 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -78131,7 +78131,7 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
@@ -78444,7 +78444,7 @@ components:
           calcoloPrezzi: Manuale
           validoAl: 2000-01-23T04:56:07.000+00:00
           righe:
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -78582,11 +78582,11 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -78724,7 +78724,7 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
@@ -78830,7 +78830,7 @@ components:
           produttoreId: 1
           concurrencyToken: 12345
           articoloComposto: false
-        provvigioneAgente: 10.0
+        provvigioneAgente: 0.1
         quantità: 10
         id: 1
         ritenutaFiscale: true
@@ -79076,14 +79076,18 @@ components:
           nullable: true
           type: number
         provvigioneAgente:
-          description: "Provvigione corrisposta all'agente, in percentuale."
-          example: 10.0
+          description: |-
+            Provvigione corrisposta all'agente, in percentuale dell'importo della riga.
+            Il valore è una frazione: `0.10` corrisponde al 10%.
+          example: 0.1
           format: double
           nullable: true
           type: number
         provvigioneCapoArea:
-          description: "Provvigione corrisposta al capo area, in percentuale."
-          example: 5.0
+          description: |-
+            Provvigione corrisposta al capo area, in percentuale dell'importo della riga.
+            Il valore è una frazione: `0.05` corrisponde al 5%.
+          example: 0.05
           format: double
           nullable: true
           type: number
@@ -80201,7 +80205,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -80339,11 +80343,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -80481,7 +80485,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -80648,7 +80652,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -80786,11 +80790,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -80928,7 +80932,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -81480,7 +81484,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -81618,11 +81622,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -81760,7 +81764,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -81927,7 +81931,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -82065,11 +82069,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -82207,7 +82211,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -82427,7 +82431,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -82565,11 +82569,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -82707,7 +82711,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -82874,7 +82878,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -83012,11 +83016,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -83154,7 +83158,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -83385,7 +83389,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -83523,11 +83527,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -83665,7 +83669,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -83832,7 +83836,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -83970,11 +83974,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -84112,7 +84116,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -84465,7 +84469,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -84603,11 +84607,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -84745,7 +84749,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -84912,7 +84916,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -85050,11 +85054,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -85192,7 +85196,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -88392,7 +88396,7 @@ components:
         calcoloPrezzi: Manuale
         validoAl: 2000-01-23T04:56:07.000+00:00
         righe:
-        - provvigioneCapoArea: 2.5
+        - provvigioneCapoArea: 0.025
           sconto2: 0.05
           sconto3: 0.0
           sconto4: 0.0
@@ -88530,11 +88534,11 @@ components:
             produttoreId: 1
             concurrencyToken: 12345
             articoloComposto: false
-          provvigioneAgente: 5.0
+          provvigioneAgente: 0.05
           prestazioneId: 1
           id: 1
           concurrencyToken: 12345
-        - provvigioneCapoArea: 2.5
+        - provvigioneCapoArea: 0.025
           sconto2: 0.05
           sconto3: 0.0
           sconto4: 0.0
@@ -88672,7 +88676,7 @@ components:
             produttoreId: 1
             concurrencyToken: 12345
             articoloComposto: false
-          provvigioneAgente: 5.0
+          provvigioneAgente: 0.05
           prestazioneId: 1
           id: 1
           concurrencyToken: 12345
@@ -88844,7 +88848,7 @@ components:
           calcoloPrezzi: Manuale
           validoAl: 2000-01-23T04:56:07.000+00:00
           righe:
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -88982,11 +88986,11 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -89124,7 +89128,7 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
@@ -89257,7 +89261,7 @@ components:
           calcoloPrezzi: Manuale
           validoAl: 2000-01-23T04:56:07.000+00:00
           righe:
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -89395,11 +89399,11 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -89537,7 +89541,7 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
@@ -90051,7 +90055,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -90189,11 +90193,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -90331,7 +90335,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -90498,7 +90502,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -90636,11 +90640,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -90778,7 +90782,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -91129,7 +91133,7 @@ components:
           articoloComposto: false
         identificativo: SN123456
         prezzo:
-          provvigioneCapoArea: 2.5
+          provvigioneCapoArea: 0.025
           sconto2: 0.05
           sconto3: 0.0
           sconto4: 0.0
@@ -91267,7 +91271,7 @@ components:
             produttoreId: 1
             concurrencyToken: 12345
             articoloComposto: false
-          provvigioneAgente: 5.0
+          provvigioneAgente: 0.05
           prestazioneId: 1
           id: 1
           concurrencyToken: 12345
@@ -91405,7 +91409,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -91543,11 +91547,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -91685,7 +91689,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -91852,7 +91856,7 @@ components:
                 calcoloPrezzi: Manuale
                 validoAl: 2000-01-23T04:56:07.000+00:00
                 righe:
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -91990,11 +91994,11 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
-                - provvigioneCapoArea: 2.5
+                - provvigioneCapoArea: 0.025
                   sconto2: 0.05
                   sconto3: 0.0
                   sconto4: 0.0
@@ -92132,7 +92136,7 @@ components:
                     produttoreId: 1
                     concurrencyToken: 12345
                     articoloComposto: false
-                  provvigioneAgente: 5.0
+                  provvigioneAgente: 0.05
                   prestazioneId: 1
                   id: 1
                   concurrencyToken: 12345
@@ -92507,7 +92511,7 @@ components:
             articoloComposto: false
           identificativo: SN123456
           prezzo:
-            provvigioneCapoArea: 2.5
+            provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -92645,7 +92649,7 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
@@ -92783,7 +92787,7 @@ components:
                   calcoloPrezzi: Manuale
                   validoAl: 2000-01-23T04:56:07.000+00:00
                   righe:
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -92921,11 +92925,11 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -93063,7 +93067,7 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
@@ -93230,7 +93234,7 @@ components:
                   calcoloPrezzi: Manuale
                   validoAl: 2000-01-23T04:56:07.000+00:00
                   righe:
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -93368,11 +93372,11 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -93510,7 +93514,7 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
@@ -93821,7 +93825,7 @@ components:
             articoloComposto: false
           identificativo: SN123456
           prezzo:
-            provvigioneCapoArea: 2.5
+            provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -93959,7 +93963,7 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
@@ -94097,7 +94101,7 @@ components:
                   calcoloPrezzi: Manuale
                   validoAl: 2000-01-23T04:56:07.000+00:00
                   righe:
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -94235,11 +94239,11 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -94377,7 +94381,7 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
@@ -94544,7 +94548,7 @@ components:
                   calcoloPrezzi: Manuale
                   validoAl: 2000-01-23T04:56:07.000+00:00
                   righe:
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -94682,11 +94686,11 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
-                  - provvigioneCapoArea: 2.5
+                  - provvigioneCapoArea: 0.025
                     sconto2: 0.05
                     sconto3: 0.0
                     sconto4: 0.0
@@ -94824,7 +94828,7 @@ components:
                       produttoreId: 1
                       concurrencyToken: 12345
                       articoloComposto: false
-                    provvigioneAgente: 5.0
+                    provvigioneAgente: 0.05
                     prestazioneId: 1
                     id: 1
                     concurrencyToken: 12345
@@ -95969,7 +95973,7 @@ components:
       additionalProperties: false
       description: Prezzo di listino.
       example:
-        provvigioneCapoArea: 2.5
+        provvigioneCapoArea: 0.025
         sconto2: 0.05
         sconto3: 0.0
         sconto4: 0.0
@@ -96107,7 +96111,7 @@ components:
           produttoreId: 1
           concurrencyToken: 12345
           articoloComposto: false
-        provvigioneAgente: 5.0
+        provvigioneAgente: 0.05
         prestazioneId: 1
         id: 1
         concurrencyToken: 12345
@@ -96191,14 +96195,18 @@ components:
           format: double
           type: number
         provvigioneAgente:
-          description: "Provvigione corrisposta all'agente, in percentuale."
-          example: 5.0
+          description: |-
+            Provvigione corrisposta all'agente, in percentuale.
+            Il valore è una frazione: `0.05` corrisponde al 5%.
+          example: 0.05
           format: double
           nullable: true
           type: number
         provvigioneCapoArea:
-          description: "Provvigione corrisposta al capo area, in percentuale."
-          example: 2.5
+          description: |-
+            Provvigione corrisposta al capo area, in percentuale.
+            Il valore è una frazione: `0.025` corrisponde al 2,5%.
+          example: 0.025
           format: double
           nullable: true
           type: number
@@ -97179,7 +97187,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -97317,11 +97325,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -97459,7 +97467,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -97626,7 +97634,7 @@ components:
               calcoloPrezzi: Manuale
               validoAl: 2000-01-23T04:56:07.000+00:00
               righe:
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -97764,11 +97772,11 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
-              - provvigioneCapoArea: 2.5
+              - provvigioneCapoArea: 0.025
                 sconto2: 0.05
                 sconto3: 0.0
                 sconto4: 0.0
@@ -97906,7 +97914,7 @@ components:
                   produttoreId: 1
                   concurrencyToken: 12345
                   articoloComposto: false
-                provvigioneAgente: 5.0
+                provvigioneAgente: 0.05
                 prestazioneId: 1
                 id: 1
                 concurrencyToken: 12345
@@ -98326,7 +98334,7 @@ components:
           calcoloPrezzi: Manuale
           validoAl: 2000-01-23T04:56:07.000+00:00
           righe:
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -98464,11 +98472,11 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -98606,7 +98614,7 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
@@ -98891,7 +98899,7 @@ components:
           calcoloPrezzi: Manuale
           validoAl: 2000-01-23T04:56:07.000+00:00
           righe:
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -99029,11 +99037,11 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
-          - provvigioneCapoArea: 2.5
+          - provvigioneCapoArea: 0.025
             sconto2: 0.05
             sconto3: 0.0
             sconto4: 0.0
@@ -99171,7 +99179,7 @@ components:
               produttoreId: 1
               concurrencyToken: 12345
               articoloComposto: false
-            provvigioneAgente: 5.0
+            provvigioneAgente: 0.05
             prestazioneId: 1
             id: 1
             concurrencyToken: 12345
